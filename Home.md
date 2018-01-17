@@ -1,1 +1,1 @@
-Welcome to the belegungsplan-bundle wiki!
+Willkommen beim Contao 4 Belegungsplan-bundle wiki!
